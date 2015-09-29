@@ -26,3 +26,7 @@
 ![Avukat](http://i.hizliresim.com/vLkm14.jpg "Avukat")
 ![AİHM ve Avukat](http://i.hizliresim.com/kg4j6q.jpg "Avrupa İnsan Hakları Mahkemesi")
 ![BM ve Avukat](http://i.hizliresim.com/95MV3o.jpg "BM Havana Toplantısı")
+
+![İdari Para Cezası](http://i.hizliresim.com/5kPW6D.jpg "İdari Para Cezası")
+![İdari Para Cezası](http://i.hizliresim.com/N4aqvk.jpg "SGK İdari Para Cezası")
+![İdari Para Cezası](http://i.hizliresim.com/2kLgG0.jpg "Trafik İdari Para Cezası")
