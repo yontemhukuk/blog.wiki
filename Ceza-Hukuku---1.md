@@ -32,3 +32,6 @@
 ![İdari Para Cezası](http://i.hizliresim.com/2kLgG0.jpg "Trafik İdari Para Cezası")
 
 ![Etkin Pişmanlık Ceza İndirimi](http://i.hizliresim.com/8bqnDa.jpg "Etkin Pişmanlık ve Ceza İndirimi")
+
+![Ağır Ceza Avukatı](http://i.hizliresim.com/aD9j92.jpg "Ağır Ceza Avukatı")
+![Ceza Avukatı](http://i.hizliresim.com/3ar9R5.jpg "Ceza Avukatı")
