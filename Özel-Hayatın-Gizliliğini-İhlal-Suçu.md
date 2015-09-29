@@ -1,1 +1,0 @@
-![Özel Hayatın Gizliliğini İhlal Suçu](http://i.hizliresim.com/Gk6jR6.jpg "Özel Hayatın Gizliliğini İhlal")
