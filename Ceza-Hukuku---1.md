@@ -12,3 +12,4 @@
 ![Özel Hayatın Gizliliğini İhlal Suçu](http://i.hizliresim.com/Gk6jR6.jpg "Özel Hayatın Gizliliğini İhlal")
 ![Tehdit Suçu](http://i.hizliresim.com/VLojbV.jpg "Tehdit Suçu ve Cezası")
 ![Meşru Müdafaa](http://i.hizliresim.com/ngzBLR.jpg "Meşru Müdafaa-Meşru Savunma")
+![Denetimli Serbestlik](http://i.hizliresim.com/d2QRDD.jpg "Denetimli Serbestlik Nedir")
