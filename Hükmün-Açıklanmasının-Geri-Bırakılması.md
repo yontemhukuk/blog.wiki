@@ -1,1 +1,3 @@
 ![Hükmün Açıklanmasının Geri Bırakılması](http://i.hizliresim.com/VLojyy.jpg)
+
+![HAGB Memurluk ve Memuriyet](http://i.hizliresim.com/3ar4Wj.jpg)
