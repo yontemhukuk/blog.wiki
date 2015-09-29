@@ -1,0 +1,1 @@
+![Hükmün Açıklanmasının Geri Bırakılması](https://hizliresim.com/VLojyy)
