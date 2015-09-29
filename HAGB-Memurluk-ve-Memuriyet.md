@@ -1,1 +1,0 @@
-![HAGB Memurluk ve Memuriyet](http://i.hizliresim.com/3ar4Wj.jpg)
