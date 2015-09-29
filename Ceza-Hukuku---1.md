@@ -3,14 +3,10 @@
 ![Haksız Tahrik](http://i.hizliresim.com/kg4yaW.jpg "Haksız Tahrik Ceza İndirimi")
 
 ![Hükmün Açıklanmasının Geri Bırakılması](http://i.hizliresim.com/VLojyy.jpg "Hükmün Açıklanmasının Geri Bırakılması")
-
 ![HAGB Memurluk ve Memuriyet](http://i.hizliresim.com/3ar4Wj.jpg "HAGB ve Memuriyet")
 
 ![Memnu Hakların İadesi](http://i.hizliresim.com/L4kjv0.jpg "Memnu Hakların İadesi")
-
 ![Memnu Hakların İadesi](http://i.hizliresim.com/3arkJ5.jpg "Memnu Hakların İadesi Yetkili Mahkeme")
-
-
 ![Memnu Hakların İadesi Memuriyet](http://i.hizliresim.com/3ar4Wj.jpg "Memuriyet ve Memnu hakların İadesi")
 
 ![Özel Hayatın Gizliliğini İhlal Suçu](http://i.hizliresim.com/Gk6jR6.jpg "Özel Hayatın Gizliliğini İhlal")
