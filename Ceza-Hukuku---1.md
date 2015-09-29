@@ -1,5 +1,13 @@
 ![Yargıtay Kararları](http://i.hizliresim.com/ZVryna.jpg)
 
+
+
+![Avukat](http://i.hizliresim.com/Aq4Wrv.jpg "Avukat")
+![Avukat](http://i.hizliresim.com/vLkm14.jpg "Avukat")
+
+![Ağır Ceza Avukatı](http://i.hizliresim.com/aD9j92.jpg "Ağır Ceza Avukatı")
+![Ceza Avukatı](http://i.hizliresim.com/3ar9R5.jpg "Ceza Avukatı")
+
 ![Haksız Tahrik](http://i.hizliresim.com/kg4yaW.jpg "Haksız Tahrik Ceza İndirimi")
 
 ![Hükmün Açıklanmasının Geri Bırakılması](http://i.hizliresim.com/VLojyy.jpg "Hükmün Açıklanmasının Geri Bırakılması")
@@ -23,7 +31,7 @@
 ![Ceza Erteleme](http://i.hizliresim.com/oZLYAQ.jpg "Hapis Cezasının Ertelenmesi")
 ![Adli Sicil Kaydı](http://i.hizliresim.com/ngzZzR.jpg "Adli Sicil Sabıka Kaydının Silinmesi")
 
-![Avukat](http://i.hizliresim.com/vLkm14.jpg "Avukat")
+
 ![AİHM ve Avukat](http://i.hizliresim.com/kg4j6q.jpg "Avrupa İnsan Hakları Mahkemesi")
 ![BM ve Avukat](http://i.hizliresim.com/95MV3o.jpg "BM Havana Toplantısı")
 
@@ -40,5 +48,9 @@
 ![CMK Avukat](http://i.hizliresim.com/po7gMq.jpg "CMK Sistemi")
 ![Bakırköy Adliyesi Avukat](http://i.hizliresim.com/d21pJn.jpg "Bakırköy Adliyesi")
 ![İstanbul Adliyesi Avukat](http://i.hizliresim.com/lyMlak.jpg "İstanbul Çağlayan Adliyesi")
+
+
+
+
 
 
