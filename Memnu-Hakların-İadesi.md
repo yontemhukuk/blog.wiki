@@ -1,0 +1,1 @@
+![Memnu Hakların İadesi](http://i.hizliresim.com/L4kjv0.jpg "Memnu Hakların İadesi")
