@@ -4,9 +4,14 @@
 
 ![Avukat](http://i.hizliresim.com/Aq4Wrv.jpg "Avukat")
 ![Avukat](http://i.hizliresim.com/vLkm14.jpg "Avukat")
-
 ![Ağır Ceza Avukatı](http://i.hizliresim.com/aD9j92.jpg "Ağır Ceza Avukatı")
 ![Ceza Avukatı](http://i.hizliresim.com/3ar9R5.jpg "Ceza Avukatı")
+
+![Ceza Avukatı](http://i.hizliresim.com/WZBOEY.jpg "Ceza Avukatı")
+![Ceza Avukatı](http://i.hizliresim.com/QlDJPv.jpg "Ceza Avukatı")
+![Ağır Ceza Avukatı](http://i.hizliresim.com/3arNZ4.jpg "Ağır Ceza Avukatı")
+
+
 
 ![Haksız Tahrik](http://i.hizliresim.com/kg4yaW.jpg "Haksız Tahrik Ceza İndirimi")
 
@@ -41,15 +46,14 @@
 
 ![Etkin Pişmanlık Ceza İndirimi](http://i.hizliresim.com/8bqnDa.jpg "Etkin Pişmanlık ve Ceza İndirimi")
 
-![Ağır Ceza Avukatı](http://i.hizliresim.com/aD9j92.jpg "Ağır Ceza Avukatı")
-![Ceza Avukatı](http://i.hizliresim.com/3ar9R5.jpg "Ceza Avukatı")
+
 
 ![İstanbul Barosu Avukat](http://i.hizliresim.com/d21pDp.jpg "İstanbul Barosu")
 ![CMK Avukat](http://i.hizliresim.com/po7gMq.jpg "CMK Sistemi")
 ![Bakırköy Adliyesi Avukat](http://i.hizliresim.com/d21pJn.jpg "Bakırköy Adliyesi")
 ![İstanbul Adliyesi Avukat](http://i.hizliresim.com/lyMlak.jpg "İstanbul Çağlayan Adliyesi")
 
-
+![Adli Para Cezası](http://i.hizliresim.com/QlDJ4A.jpg "Adli Para Cezası")
 
 
 
