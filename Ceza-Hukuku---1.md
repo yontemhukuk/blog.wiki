@@ -18,3 +18,5 @@
 
 ![İnternet Yoluyla Hakaret](http://i.hizliresim.com/L4kmg0.jpg "İnternet Yoluyla Hakaret Suçu")
 ![Karşılıklı Hakaret](http://i.hizliresim.com/4k7XOL.jpg "Karşılıklı Hakaret Suçu")
+
+![Yağma Suçu](http://i.hizliresim.com/Yl1v6j.jpg "Gasp Suçu")
