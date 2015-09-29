@@ -17,3 +17,4 @@
 ![Bilişim Suçları ](http://i.hizliresim.com/zV89gj.jpg "Bilişim Suçları Nelerdir")
 
 ![İnternet Yoluyla Hakaret](http://i.hizliresim.com/L4kmg0.jpg "İnternet Yoluyla Hakaret Suçu")
+![Karşılıklı Hakaret](http://i.hizliresim.com/4k7XOL.jpg "Karşılıklı Hakaret Suçu")
