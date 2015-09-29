@@ -39,6 +39,6 @@
 ![İstanbul Barosu Avukat](http://i.hizliresim.com/d21pDp.jpg "İstanbul Barosu")
 ![CMK Avukat](http://i.hizliresim.com/po7gMq.jpg "CMK Sistemi")
 ![Bakırköy Adliyesi Avukat](http://i.hizliresim.com/d21pJn.jpg "Bakırköy Adliyesi")
-![İstanbul Adliyesi Avukat](http://i.hizliresim.com/lyMlak.jpg "İstanbul Çağlayan Adliyesi)
+![İstanbul Adliyesi Avukat](http://i.hizliresim.com/lyMlak.jpg "İstanbul Çağlayan Adliyesi")
 
 
