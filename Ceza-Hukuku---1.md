@@ -30,3 +30,5 @@
 ![İdari Para Cezası](http://i.hizliresim.com/5kPW6D.jpg "İdari Para Cezası")
 ![İdari Para Cezası](http://i.hizliresim.com/N4aqvk.jpg "SGK İdari Para Cezası")
 ![İdari Para Cezası](http://i.hizliresim.com/2kLgG0.jpg "Trafik İdari Para Cezası")
+
+![Etkin Pişmanlık Ceza İndirimi](http://i.hizliresim.com/8bqnDa.jpg "Etkin Pişmanlık ve Ceza İndirimi")
