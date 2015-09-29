@@ -10,6 +10,7 @@
 ![Ceza Avukatı](http://i.hizliresim.com/WZBOEY.jpg "Ceza Avukatı")
 ![Ceza Avukatı](http://i.hizliresim.com/QlDJPv.jpg "Ceza Avukatı")
 ![Ağır Ceza Avukatı](http://i.hizliresim.com/3arNZ4.jpg "Ağır Ceza Avukatı")
+![Gayrimenkul Avukatı](http://i.hizliresim.com/lyJVll.jpg "Gayrimenkul Avukatı")
 
 
 
