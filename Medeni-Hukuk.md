@@ -1,4 +1,4 @@
-![Avukat](http://i.hizliresim.com/Aq4Wrv.jpg "Avukat"
+![Avukat](http://i.hizliresim.com/Aq4Wrv.jpg "Avukat")
 ![Bakırköy Avukat](http://i.hizliresim.com/J4Rmg5.jpg "Avukat ve Sözleşme")
 ![İstanbul Avukat](http://i.hizliresim.com/4k7X4p.jpg "Boşanma Avukatı")
 ![Avukat](http://i.hizliresim.com/XoV6m0.jpg "Avukat")
