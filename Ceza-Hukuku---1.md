@@ -21,3 +21,4 @@
 
 ![Yağma Suçu](http://i.hizliresim.com/Yl1v6j.jpg "Gasp Suçu")
 ![Ceza Erteleme](http://i.hizliresim.com/oZLYAQ.jpg "Hapis Cezasının Ertelenmesi")
+![Adli Sicil Kaydı](http://i.hizliresim.com/ngzZzR.jpg "Adli Sicil Sabıka Kaydının Silinmesi")
