@@ -15,3 +15,5 @@
 ![Denetimli Serbestlik](http://i.hizliresim.com/d2QRDD.jpg "Denetimli Serbestlik Nedir")
 ![Açık Cezaevine Geçiş Şartları](http://i.hizliresim.com/j20mPn.jpg "Açık Cezaevine Ayrılma Şartları")
 ![Bilişim Suçları ](http://i.hizliresim.com/zV89gj.jpg "Bilişim Suçları Nelerdir")
+
+![İnternet Yoluyla Hakaret](http://i.hizliresim.com/L4kmg0.jpg "İnternet Yoluyla Hakaret Suçu")
