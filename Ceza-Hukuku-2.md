@@ -1,0 +1,1 @@
+![Görevi Kötüye Kullanma](http://i.hizliresim.com/p9voQ0.jpg "Görevi Kötüye Kullanma Suçu")
