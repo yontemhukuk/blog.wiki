@@ -1,4 +1,4 @@
-[Hırsızlık Suçu](http://i.hizliresim.com/D9M0yl.jpg "Hırsızlık Suçu ve Cezası")
+![Hırsızlık Suçu](http://i.hizliresim.com/D9M0yl.jpg "Hırsızlık Suçu ve Cezası")
 
 ![Mala Zarar Verme](http://i.hizliresim.com/n27Wq0.jpg "Mala Zarar Verme Suçu")
 
