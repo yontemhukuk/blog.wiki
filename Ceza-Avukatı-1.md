@@ -1,4 +1,6 @@
 
+![Ceza Avukatı](http://i.hizliresim.com/25k68N.jpg "Ceza Avukatı")   
+
 
 ![Ceza Avukatı](http://www.jpeg-optimizer.com/uploaded_images_final/ceza-avukati__1444843431_88.224.152.246.jpg "Ceza Avukatı")      
 Görevi Kötüye Kullanma Suçu
