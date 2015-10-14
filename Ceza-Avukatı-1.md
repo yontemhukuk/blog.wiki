@@ -1,3 +1,10 @@
+![Ceza Avukatı](http://i.hizliresim.com/jj2gyn.jpg "Ceza Avukatı")  
+
+![Ceza Avukatı](http://i.hizliresim.com/o9ZXl9.jpg "Ceza Avukatı")     
+Özel Hayatın Gizliliğini İhlal Suçu  
+
+
+
 ![Ceza Avukatı](http://i.hizliresim.com/jj2gyn.jpg "Ceza Avukatı")       
 Memnu Hakların İadesi   
 
@@ -5,7 +12,8 @@ Memnu Hakların İadesi
  Tehdit Suçu
 
 
-![Ceza Avukatı](http://i.hizliresim.com/25k68N.jpg "Ceza Avukatı")   
+![Ceza Avukatı](http://i.hizliresim.com/25k68N.jpg "Ceza Avukatı")     
+ Meşru Müdafaa 
 
 
 ![Ceza Avukatı](http://www.jpeg-optimizer.com/uploaded_images_final/ceza-avukati__1444843431_88.224.152.246.jpg "Ceza Avukatı")      
