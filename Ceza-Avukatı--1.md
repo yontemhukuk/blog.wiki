@@ -1,4 +1,5 @@
-![Ceza Avukatı](http://i.hizliresim.com/NW4pl5.jpg "Ceza Avukatı")          İnsanlığa Karşı İşlenen Suçlar
+![Ceza Avukatı](http://i.hizliresim.com/NW4pl5.jpg "Ceza Avukatı")         
+ İnsanlığa Karşı İşlenen Suçlar
 
 ![Ceza Avukatı](http://i.hizliresim.com/WEZ04N.jpg "Ceza Avukatı")    Açık Cezaevine Geçiş Şartları
 
