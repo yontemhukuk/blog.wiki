@@ -1,6 +1,6 @@
 ![Ceza Avukatı]
 
-![Ceza Avukatı]http://i.hizliresim.com/WEZ04N.jpg "Ceza Avukatı")
+![Ceza Avukatı](http://i.hizliresim.com/WEZ04N.jpg "Ceza Avukatı")
 
 ![Ceza Avukatı](http://i.hizliresim.com/1rkV9B.jpg "Ceza Avukatı")    Etkin Pişmanlık
 
