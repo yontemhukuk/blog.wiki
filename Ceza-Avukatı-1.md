@@ -1,4 +1,5 @@
-![Ceza Avukatı](http://i.hizliresim.com/jj2gyn.jpg "Ceza Avukatı")   
+![Ceza Avukatı](http://i.hizliresim.com/jj2gyn.jpg "Ceza Avukatı")       
+Memnu Hakların İadesi   
 
 ![Ceza Avukatı](http://i.hizliresim.com/QWlLvA.jpg "Ceza Avukatı")     
  Tehdit Suçu
