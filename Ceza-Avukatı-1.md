@@ -1,4 +1,7 @@
 
+![Ceza Avukatı](http://i.hizliresim.com/LE4D8V.jpg "Ceza Avukatı")        
+ Uluslararası Suçlarda Hukuka Uygunluk Nedenleri
+
 ![Ceza Avukatı](http://i.hizliresim.com/a0DYn2.jpg "Ceza Avukatı")     
    Hırsızlık Suçu
 
