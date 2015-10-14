@@ -1,4 +1,8 @@
 
+![Tutuklama Kararı](http://i.hizliresim.com/ZJVOGg.jpg "Tutuklama Kararı")
+
+
+
 ![Gizli Tanık](http://i.hizliresim.com/B40yW9.jpg "Gizli Tanık")
 
 
