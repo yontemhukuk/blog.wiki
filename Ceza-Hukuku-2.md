@@ -1,4 +1,7 @@
 
+![Gizli Tanık](http://i.hizliresim.com/B40yW9.jpg "Gizli Tanık")
+
+
 ![Tanık ve Tanığın Dinlenmesi](http://i.hizliresim.com/D9Ry7y.gif "Tanık ve Tanıkların Dinlenmesi")
 
 ![Tanık ve Tanıklıktan Çekinme](http://i.hizliresim.com/l9ybvg.gif "Tanık ve Tanığın Çekinmesi")
