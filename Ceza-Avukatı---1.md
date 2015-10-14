@@ -3,7 +3,7 @@
 ![Ceza Avukatı](http://i.hizliresim.com/jj28Oj.jpg "Ceza Avukatı") 
 Soykırım Suçu
 
-![Ceza Avukatı](http://i.hizliresim.com/7PbqQL.jpg "Ceza Avukatı") 
+![Ceza Avukatı](http://i.hizliresim.com/7PbqQL.jpg "Ceza Avukatı")       
 Savaş Suçları
 
 ![Ceza Avukatı](http://i.hizliresim.com/NW4pl5.jpg "Ceza Avukatı")         
