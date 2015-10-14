@@ -1,4 +1,5 @@
-
+![Tanık](http://i.hizliresim.com/LE4nRo.jpg "Tanık")      
+ Tanık 
 
 ![Hırsızlık Suçu](http://i.hizliresim.com/D9M0yl.jpg "Hırsızlık Suçu ve Cezası")
 
