@@ -1,4 +1,4 @@
-
+![Ceza Avukatı](http://i.hizliresim.com/1rkV9B.jpg "Ceza Avukatı")  Etkin Pişmanlık
 
 ![Ceza Avukatı](http://i.hizliresim.com/o9Z01m.jpg "Ceza Avukatı") İç Güvenlik Kanunu
 
