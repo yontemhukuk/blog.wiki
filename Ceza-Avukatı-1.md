@@ -2,7 +2,8 @@
 Tanık
 
 
-![Ceza Avukatı](http://i.hizliresim.com/7PbNAr.jpg "Ceza Avukatı")
+![Ceza Avukatı](http://i.hizliresim.com/7PbNAr.jpg "Ceza Avukatı")    
+ İdari Para Cezası
 
 ![Ceza Avukatı](http://i.hizliresim.com/68k94v.jpg "Ceza Avukatı")      
 Suç ve Cezanın Şahsiliği
