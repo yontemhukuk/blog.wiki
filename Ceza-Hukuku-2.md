@@ -1,5 +1,7 @@
 
 
+![Ceza Avukatı](http://i.hizliresim.com/o9Z01m.jpg "Ceza Avukatı") İç Güvenlik Kanunu
+
 ![Ceza Avukatı](http://i.hizliresim.com/3Pav54.jpg "Ceza Avukatı")  Denetimli Serbestlik
 
 ![Ceza Avukatı](http://www.jpeg-optimizer.com/uploaded_images_final/Ceza-avukati__1444826209_88.224.152.246.jpg "Ceza Avukatı")    Adli Para Cezası
