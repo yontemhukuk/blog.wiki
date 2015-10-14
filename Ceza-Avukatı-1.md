@@ -1,4 +1,5 @@
-
+![Ceza Avukatı](http://i.hizliresim.com/n2glmg.jpg "Ceza Avukatı")     
+ Yağma Suçu    
 
 ![Ceza Avukatı](http://i.hizliresim.com/48kzZJ.jpg "Ceza Avukatı")       
 Hapis Cezasının Ertelenmesi
