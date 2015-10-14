@@ -1,4 +1,7 @@
 
+![Ceza Avukatı](http://i.hizliresim.com/QWl2oA.jpg "Ceza Avukatı")        
+ Hakaret Suçu
+
 ![Ceza Avukatı](http://i.hizliresim.com/LE4D8V.jpg "Ceza Avukatı")        
  Uluslararası Suçlarda Hukuka Uygunluk Nedenleri
 
