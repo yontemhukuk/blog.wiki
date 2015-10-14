@@ -1,4 +1,6 @@
+![Ceza Avukatı]
 
+![Ceza Avukatı](http://i.hizliresim.com/D9RPaz.jpg "Ceza Avukatı")
 
 ![Ceza Avukatı](http://i.hizliresim.com/jj28Oj.jpg "Ceza Avukatı") 
 Soykırım Suçu
