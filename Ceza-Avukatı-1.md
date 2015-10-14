@@ -1,4 +1,8 @@
-![Ceza Avukatı](http://i.hizliresim.com/n2gOZV.jpg "Ceza Avukatı")  
+
+![Ceza Avukatı](http://i.hizliresim.com/o9ZOGR.jpg "Ceza Avukatı")  
+
+![Ceza Avukatı](http://i.hizliresim.com/n2gOZV.jpg "Ceza Avukatı")        
+Yakalama İşlemi
 
 
 ![Ceza Avukatı](http://i.hizliresim.com/jj2yAj.jpg "Ceza Avukatı")    
