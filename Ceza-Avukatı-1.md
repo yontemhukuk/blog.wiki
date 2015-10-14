@@ -3,7 +3,8 @@
 ![Ceza Avukatı](http://i.hizliresim.com/48kzZJ.jpg "Ceza Avukatı")       
 Hapis Cezasının Ertelenmesi
 
-![Ceza Avukatı](http://i.hizliresim.com/o9ZOGR.jpg "Ceza Avukatı")  
+![Ceza Avukatı](http://i.hizliresim.com/o9ZOGR.jpg "Ceza Avukatı")        
+Adli Sicil Kaydının Silinmesi
 
 ![Ceza Avukatı](http://i.hizliresim.com/n2gOZV.jpg "Ceza Avukatı")        
 Yakalama İşlemi
