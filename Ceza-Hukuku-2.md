@@ -1,4 +1,8 @@
 
+
+![Tutuklamaya İtiraz Dilekçesi](http://i.hizliresim.com/3PaEjA.jpg "Tutuklamaya İtiraz Dilekçesi")
+
+
 ![Tutuklamaya İtiraz](http://i.hizliresim.com/0LkEbD.jpg "Tutuklamaya İtiraz") 
 
 ![Tutuklama Kararı](http://i.hizliresim.com/ZJVOGg.jpg "Tutuklama Kararı")     
