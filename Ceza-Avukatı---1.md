@@ -1,3 +1,5 @@
+![Ceza Avukatı](http://i.hizliresim.com/7PbqQL.jpg "Ceza Avukatı")
+
 ![Ceza Avukatı](http://i.hizliresim.com/NW4pl5.jpg "Ceza Avukatı")         
  İnsanlığa Karşı İşlenen Suçlar
 
