@@ -1,3 +1,7 @@
+
+![Tanık ve Tanığın Yemini](http://i.hizliresim.com/ZJVEvA.jpg "Tanık ve Tanığın Yemini"
+
+
 ![Tanık](http://i.hizliresim.com/LE4nRo.jpg "Tanık")      
  Tanık 
 
