@@ -1,6 +1,8 @@
-![Ceza Avukatı](http://i.hizliresim.com/68k94v.jpg "Ceza Avukatı")
+![Ceza Avukatı](http://i.hizliresim.com/68k94v.jpg "Ceza Avukatı")      
+Suç ve Cezanın Şahsiliği
 
-![Ceza Avukatı](http://i.hizliresim.com/D9RPaz.jpg "Ceza Avukatı")
+![Ceza Avukatı](http://i.hizliresim.com/D9RPaz.jpg "Ceza Avukatı")     
+ Hükmün Açıklanmasının Geri Bırakılması
 
 ![Ceza Avukatı](http://i.hizliresim.com/jj28Oj.jpg "Ceza Avukatı") 
 Soykırım Suçu
