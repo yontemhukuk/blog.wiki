@@ -1,4 +1,5 @@
-
+![Ceza Avukatı](http://i.hizliresim.com/ZJV34Z.jpg "Ceza Avukatı")     
+Görevi Kötüye Kullanma Suçu
 
 ![Ceza Avukatı](http://i.hizliresim.com/ZJV34Z.jpg "Ceza Avukatı")       
 Bilişim Suçları Nelerdir
