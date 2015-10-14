@@ -1,10 +1,14 @@
 
+![Ceza Avukatı](http://i.hizliresim.com/J64VdY.jpg "Ceza Avukatı") 
+
+
 ![Ceza Avukatı](http://i.hizliresim.com/gyArmL.jpg "Ceza Avukatı")     
  Mala Zarar verme Suçu
 
 
 
-![Ceza Avukatı](http://i.hizliresim.com/vRL6Wm.jpg "Ceza Avukatı")  
+![Ceza Avukatı](http://i.hizliresim.com/vRL6Wm.jpg "Ceza Avukatı")      
+Hükmün Açıklanmasının Geri Bırakılması 
 
 ![Ceza Avukatı](http://i.hizliresim.com/o9ZXl9.jpg "Ceza Avukatı")     
 Özel Hayatın Gizliliğini İhlal Suçu  
