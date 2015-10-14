@@ -1,3 +1,7 @@
+![Ceza Avukatı](http://i.hizliresim.com/B40LZ9.jpg "Ceza Avukatı")     
+Tutuklama
+
+
 ![Ceza Avukatı](http://i.hizliresim.com/d027AD.jpg "Ceza Avukatı")      
 Tanık
 
