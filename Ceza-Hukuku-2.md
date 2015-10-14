@@ -1,4 +1,6 @@
 
+![Tanık ve Tanıklıktan Çekinme](http://i.hizliresim.com/l9ybvg.gif "Tanık ve Tanığın Çekinmesi")
+
 ![Tanık ve Tanığın Yemini](http://i.hizliresim.com/ZJVEvA.jpg "Tanık ve Tanığın Yemini")
 
 
