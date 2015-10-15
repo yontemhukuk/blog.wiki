@@ -1,7 +1,9 @@
 
+![Bilişim Suçu](http://i.hizliresim.com/XJoaL6.jpg "Bilişim Suçu")
+![Bilişim Suçları](http://i.hizliresim.com/yRlBo0.jpg "Bilişim Suçları")
+
 
 ![Tutuklamaya İtiraz Dilekçesi](http://i.hizliresim.com/3PaEjA.jpg "Tutuklamaya İtiraz Dilekçesi")
-
 
 ![Tutuklamaya İtiraz](http://i.hizliresim.com/0LkEbD.jpg "Tutuklamaya İtiraz") 
 
