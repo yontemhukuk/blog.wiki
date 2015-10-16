@@ -108,7 +108,7 @@ Açık Cezaevine Geçiş Şartları
 ![Ceza Avukatı](http://i.hizliresim.com/o9Z01m.jpg "Ceza Avukatı")   
  İç Güvenlik Kanunu
 
-![Ceza Avukatı](http://i.hizliresim.com/3Pav54.jpg "Ceza Avukatı")    
+![Ceza Avukatı](http://i.hizliresim.com/o998Lk.jpg "Ceza Avukatı")    
  Denetimli Serbestlik
 
 ![Ceza Avukatı](http://i.hizliresim.com/jjj1ZG.jpg "Ceza Avukatı")       
