@@ -1,5 +1,7 @@
 
 
+![Ağır Ceza Avukatı](http://i.hizliresim.com/9EENOZ.jpg "Ağır Ceza Avukatı") 
+
 
 ![Ceza Avukatı](http://i.hizliresim.com/a002YO.jpg "Ceza Avukatı")     
  Suçta ve Cezada Kanunilik İlkesi
