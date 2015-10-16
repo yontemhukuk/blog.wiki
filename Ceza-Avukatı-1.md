@@ -111,7 +111,7 @@ Açık Cezaevine Geçiş Şartları
 ![Ceza Avukatı](http://i.hizliresim.com/3Pav54.jpg "Ceza Avukatı")    
  Denetimli Serbestlik
 
-![Ceza Avukatı](http://www.jpeg-optimizer.com/uploaded_images_final/Ceza-avukati__1444826209_88.224.152.246.jpg "Ceza Avukatı")       
+![Ceza Avukatı](http://i.hizliresim.com/jjj1ZG.jpg "Ceza Avukatı")       
 Adli Para Cezası
 
 ![Ceza Avukatı](http://i.hizliresim.com/YJlqNk.jpg "Ceza Avukatı")    
