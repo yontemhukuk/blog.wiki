@@ -34,9 +34,9 @@ Hükmün Açıklanmasının Geri Bırakılması
 
 
 ![Ceza Avukatı](http://i.hizliresim.com/PBBmZ5.jpg "Ceza Avukatı")       
-Memnu Hakların İadesi   
+Memnu Hakların İadesi -yanlış resim check it  
 
-![Ceza Avukatı](http://i.hizliresim.com/QWlLvA.jpg "Ceza Avukatı")     
+![Ceza Avukatı](http://i.hizliresim.com/PBBmZ5.jpg "Ceza Avukatı")     
  Tehdit Suçu
 
 
