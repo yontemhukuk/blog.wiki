@@ -1,5 +1,5 @@
 
-![Temyiz Dilekçesi](http://i.hizliresim.com/NWlkGP.jpg)](http://hizliresim.com/NWlkGP "Temyiz Dilekçesi Örneği")
+![Temyiz Dilekçesi](http://hizliresim.com/NWlkGP "Temyiz Dilekçesi Örneği")
 
 ![Suçta ve Cezada Kanunilik İlkesi](http://i.hizliresim.com/D99456.jpg "Kanunsuz Suç ve Ceza Olmaz İlkesi")
 
