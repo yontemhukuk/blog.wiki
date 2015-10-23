@@ -1,4 +1,5 @@
 
+![Ceza Avukatı](img.dinakaran.com/data1/DNewsimages/Tamil-Daily-News-Paper_74399530888.jpg "Ceza Avukatı")
 
 ![Ceza Avukatı](http://i.hizliresim.com/zYrlyY.jpg "Ceza Avukatı")
 
