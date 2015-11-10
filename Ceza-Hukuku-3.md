@@ -7,7 +7,7 @@
  ![Bilişim Sistemi Kullanılarak Nitelikli Dolandırıcılık Suçu](http://www.jpeg-optimizer.com/uploaded_images_final/Bilisim-sistemleri-kullanilarak-nitelikli-dolandiricilik-sucu__1447164109_78.172.158.161.jpg "Nitelikli Dolandırıcılık suçu" "width=407px height=217px")
 
 
- ![Banka Dolandırıcılık Suçu Cezası](http://www.jpeg-optimizer.com/uploaded_images_final/Dolandiricilik-sucu__1447163649_78.172.158.161.jpg "Dolandırıcılık suçu cezası" "width=285px height=109px")
+ ![Banka Dolandırıcılık Suçu Cezası](http://i.hizliresim.com/l9Dq9l.jpg "Dolandırıcılık suçu cezası" "width=285px height=109px")
 
 
 
