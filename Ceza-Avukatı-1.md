@@ -1,3 +1,7 @@
+
+![Ceza Avukatı](http://www.jpeg-optimizer.com/uploaded_images_final/ceza-avukati__1447161934_78.172.158.161.jpg "Ceza Avukatı")         
+Dolandırıcılık Suçu     
+
 ![Ağır Ceza Avukatı](http://i.hizliresim.com/m5o68y.jpg "Ağır Ceza Avukatı")      
 Ağır Ceza Avukatı
 
