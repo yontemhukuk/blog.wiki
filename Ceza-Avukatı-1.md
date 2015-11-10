@@ -57,8 +57,6 @@ Hükmün Açıklanmasının Geri Bırakılması
  Meşru Müdafaa 
 
 
-![Ceza Avukatı](http://www.jpeg-optimizer.com/uploaded_images_final/ceza-avukati__1444843431_88.224.152.246.jpg "Ceza Avukatı")      
-Görevi Kötüye Kullanma Suçu
 
 ![Ceza Avukatı](http://i.hizliresim.com/ZJV34Z.jpg "Ceza Avukatı")       
 Bilişim Suçları Nelerdir
