@@ -14,7 +14,7 @@
 
 
 
-![Haksız Tahrik](http://i.hizliresim.com/kg4yaW.jpg "Haksız Tahrik Ceza İndirimi")
+![Haksız Tahrik](http://i.hizliresim.com/YJy7qj.jpg "Haksız Tahrik Ceza İndirimi")
 
 ![Hükmün Açıklanmasının Geri Bırakılması](http://i.hizliresim.com/VLojyy.jpg "Hükmün Açıklanmasının Geri Bırakılması")
 ![HAGB Memurluk ve Memuriyet](http://i.hizliresim.com/3ar4Wj.jpg "HAGB ve Memuriyet")
