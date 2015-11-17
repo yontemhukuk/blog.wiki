@@ -19,5 +19,5 @@
 
 ![Kamu Görevlisi Resmi Evrakta Sahtecilik](http://i.hizliresim.com/MWM0PN.jpg "Kamu Görevlisi Resmi Evrakta Sahtecilik")
 
-![Resmi Belgede Sahtecilik Cezası](i.hizliresim.com/a0ZL04.jpg "Resmi Belgede Sahtecilik Cezası")
+![Resmi Belgede Sahtecilik Cezası](http://hizliresim.com/a0ZL04 "Resmi Belgede Sahtecilik Cezası")
 
