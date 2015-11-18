@@ -1,23 +1,29 @@
- ![Dolandırıcılık Suçu](http://i.hizliresim.com/9E1gNr.jpg "Dolandırıcılık suçu")
 
+
+![Özel Belgede Sahtecilik Cezası](http://i.hizliresim.com/AglWjv.jpg "Özel Belgede Sahtecilik Cezası")
+
+
+![Resmi Belgede Sahtecilik Suçu](http://i.hizliresim.com/RB5181.jpg "Resmi Belgede Sahtecilik Suçu")
+
+![Resmi Evrakta Sahtecilik Suçu](http://i.hizliresim.com/n2qjX1.jpg "Resmi Evrakta Sahtecilik Suçu")
+
+![Kamu Görevlisi Resmi Evrakta Sahtecilik](http://i.hizliresim.com/MWM0PN.jpg "Kamu Görevlisi Resmi Evrakta Sahtecilik")
+
+![Resmi Belgede Sahtecilik Cezası](http://i.hizliresim.com/a0ZL04.jpg "Resmi Belgede Sahtecilik Cezası")
+
+
+
+
+
+ ![Dolandırıcılık Suçu](http://i.hizliresim.com/9E1gNr.jpg "Dolandırıcılık suçu")
 
  ![Nitelikli Dolandırıcılık Suçu](http://i.hizliresim.com/OB6VvP.jpg "Nitelikli Dolandırıcılık suçu")
 
-
- ![Bilişim Sistemi Kullanılarak Nitelikli Dolandırıcılık Suçu](http://i.hizliresim.com/YJLqVD.jpg "Nitelikli Dolandırıcılık suçu")
-
+ ![Bilişim Sistemi Kullanılarak Nitelikli Dolandırıcılık Suçu](http://i.hizliresim.com/YJLqVD.jpg "Nitelikli Dolandırıcılık Suçu")
 
  ![Banka Dolandırıcılık Suçu Cezası](http://i.hizliresim.com/l9Dq9l.jpg "Dolandırıcılık suçu cezası" "width=285px height=109px")
 
 
 
-![Resmi Belgede Sahtecilik Suçu](http://i.hizliresim.com/RB5181.jpg "Resmi Belgede Sahtecilik Suçu")
 
-
-![Resmi Evrakta Sahtecilik Suçu](http://i.hizliresim.com/n2qjX1.jpg "Resmi Evrakta Sahtecilik Suçu")
-
-
-![Kamu Görevlisi Resmi Evrakta Sahtecilik](http://i.hizliresim.com/MWM0PN.jpg "Kamu Görevlisi Resmi Evrakta Sahtecilik")
-
-![Resmi Belgede Sahtecilik Cezası](http://i.hizliresim.com/a0ZL04.jpg "Resmi Belgede Sahtecilik Cezası")
 
