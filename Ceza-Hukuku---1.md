@@ -27,7 +27,10 @@
 ![Özel Hayatın Gizliliğini İhlal Suçu](http://i.hizliresim.com/Gk6jR6.jpg "Özel Hayatın Gizliliğini İhlal")
 ![Tehdit Suçu](http://i.hizliresim.com/VLojbV.jpg "Tehdit Suçu ve Cezası")
 ![Meşru Müdafaa](http://i.hizliresim.com/ngzBLR.jpg "Meşru Müdafaa-Meşru Savunma")
+
 ![Denetimli Serbestlik](http://i.hizliresim.com/d2QRDD.jpg "Denetimli Serbestlik Nedir")
+![Denetimli Serbestlik](http://i.hizliresim.com/n2q1R1.jpg "Denetimli Serbestlik")
+
 ![Açık Cezaevine Geçiş Şartları](http://i.hizliresim.com/j20mPn.jpg "Açık Cezaevine Ayrılma Şartları")
 ![Bilişim Suçları ](http://i.hizliresim.com/zV89gj.jpg "Bilişim Suçları Nelerdir")
 
