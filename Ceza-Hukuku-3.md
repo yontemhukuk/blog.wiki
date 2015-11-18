@@ -1,3 +1,5 @@
+
+![Özel Evrakta Sahtecilik Cezası](http://i.hizliresim.com/3P40Vj.jpg "Özel Evrakta Sahtecilik Cezası")
 ![Özel Belgede Sahtecilik Cezası](http://i.hizliresim.com/V6Jd8P.jpg "Özel Belgede Sahtecilik Cezası")
 ![Özel Belgede Sahtecilik](http://i.hizliresim.com/XJzAE5.jpg "Özel Belgede Sahtecilik")
 ![Özel Evrakta Sahtecilik Suçu](http://i.hizliresim.com/bYomqG.jpg "Özel Evrakta Sahtecilik Suçu")
@@ -23,7 +25,6 @@
  ![Bilişim Sistemi Kullanılarak Nitelikli Dolandırıcılık Suçu](http://i.hizliresim.com/YJLqVD.jpg "Nitelikli Dolandırıcılık Suçu")
 
  ![Banka Dolandırıcılık Suçu Cezası](http://i.hizliresim.com/l9Dq9l.jpg "Dolandırıcılık suçu cezası" "width=285px height=109px")
-
 
 
 
