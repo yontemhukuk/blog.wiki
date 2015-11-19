@@ -1,6 +1,7 @@
 
 ![Ceza İndirimi](http://i.hizliresim.com/8Qj1JW.jpg "Ceza İndirimi")
 ![Ceza İndirimi](http://i.hizliresim.com/48NldY.jpg "Ceza İndirimi")
+![Ceza İndirimi](http://i.hizliresim.com/m50Ed1.jpg "Ceza İndirimi")
 
 
 
