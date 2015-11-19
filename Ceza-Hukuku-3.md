@@ -1,4 +1,8 @@
 
+![Ceza İndirimi](http://i.hizliresim.com/8Qj1JW.jpg "Ceza İndirimi")
+
+
+
 ![Özel Evrakta Sahtecilik Cezası](http://i.hizliresim.com/3P40Vj.jpg "Özel Evrakta Sahtecilik Cezası")
 ![Özel Belgede Sahtecilik Cezası](http://i.hizliresim.com/V6Jd8P.jpg "Özel Belgede Sahtecilik Cezası")
 ![Özel Belgede Sahtecilik](http://i.hizliresim.com/XJzAE5.jpg "Özel Belgede Sahtecilik")
