@@ -1,4 +1,5 @@
 
+![Adli Para Cezası](http://i.hizliresim.com/zYNoO4.jpg "Adli Para Cezası")
 
 ![Hükmün Açıklanmasının Geri Bırakılması](http://i.hizliresim.com/25p4R0.jpg "Hükmün Açıklanmasının Geri Bırakılması")
 
