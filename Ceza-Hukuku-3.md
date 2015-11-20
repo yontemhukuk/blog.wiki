@@ -1,4 +1,7 @@
 
+
+![Hükmün Açıklanmasının Geri Bırakılması](http://i.hizliresim.com/25p4R0.jpg "Hükmün Açıklanmasının Geri Bırakılması")
+
 ![Ceza İndirimi](http://i.hizliresim.com/8Qj1JW.jpg "Ceza İndirimi")
 ![Uyuşturucu Madde Suçu Etkin Pişmanlık](http://i.hizliresim.com/qRzEPd.jpg "Uyuşturucu Madde Suçu Etkin Pişmanlık")
 ![Ceza İndirimi](http://i.hizliresim.com/48NldY.jpg "Ceza İndirimi")
