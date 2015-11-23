@@ -31,7 +31,7 @@
 ![Denetimli Serbestlik](http://i.hizliresim.com/d2QRDD.jpg "Denetimli Serbestlik Nedir")
 ![Denetimli Serbestlik](http://i.hizliresim.com/n2q1R1.jpg "Denetimli Serbestlik")
 
-![Açık Cezaevine Geçiş Şartları](http://i.hizliresim.com/j20mPn.jpg "Açık Cezaevine Ayrılma Şartları")
+![Açık Cezaevine Geçiş Şartları](http://i.hizliresim.com/W92M88.jpg "Açık Cezaevine Ayrılma Şartları")
 ![Firar ve Açık Cezaevine Ayrılma Şartları](http://i.hizliresim.com/0NVZ7D.jpg "Firar ve Açık Cezaevine Ayrılma Şartları")
 
 
