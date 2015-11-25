@@ -1,3 +1,5 @@
+
+![Güveni Kötüye Kullanma Suçu](http://i.hizliresim.com/gVnXg5.jpg "Güveni Kötüye Kullanma Suçu")
 ![Güveni Kötüye Kullanma Suçu](http://i.hizliresim.com/j1Ln8G.jpg "Güveni Kötüye Kullanma Suçu")
 
 
