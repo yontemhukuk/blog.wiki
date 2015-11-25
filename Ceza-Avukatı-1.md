@@ -1,4 +1,4 @@
-
+![Ceza Avukatı](http://i.hizliresim.com/Lg23jb.jpg "Ceza Avukatı")  
 
 ![Ceza Avukatı](http://i.hizliresim.com/zYNomg.jpg "Ceza Avukatı")  
 
