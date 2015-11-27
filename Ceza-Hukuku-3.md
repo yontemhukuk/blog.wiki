@@ -1,7 +1,7 @@
 
 
 
-![Hırsızlık Suçu](http://i.hizliresim.com/9qEQV8.jpg "Hırsızlık Suçu")
+![Hırsızlık Suçu](http://i.hizliresim.com/0NL1BW.jpg "Hırsızlık Suçu")
 ![Hırsızlık Suçu](http://i.hizliresim.com/zlYa7B.jpg "Hırsızlık Suçu")
 
 ![Güveni Kötüye Kullanma](http://i.hizliresim.com/yomvGN.jpg "Güveni Kötüye Kullanma")
