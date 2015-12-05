@@ -1,4 +1,4 @@
-
+![İftira Suçu](http://i.hizliresim.com/NgD0vN.jpg "İftira Suçu")
 ![İftira Suçu Nedir](http://i.hizliresim.com/q8vOaZ.jpg "İftira Suçu Nedir")
 
 ![Hırsızlık Suçu](http://i.hizliresim.com/0NL1BW.jpg "Hırsızlık Suçu")
