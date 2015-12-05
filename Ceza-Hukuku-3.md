@@ -1,3 +1,5 @@
+![İftira Suçu](http://i.hizliresim.com/NgDR1Y.jpg "İftira Suçu")
+![İftira Suçu Cezası](http://i.hizliresim.com/YW67bA.jpg "İftira Suçu Cezası")
 ![İftira Suçu](http://i.hizliresim.com/NgD0vN.jpg "İftira Suçu")
 ![İftira Suçu Nedir](http://i.hizliresim.com/q8vOaZ.jpg "İftira Suçu Nedir")
 
