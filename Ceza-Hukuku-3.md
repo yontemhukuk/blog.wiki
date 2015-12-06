@@ -1,3 +1,7 @@
+
+![Hükmün Açıklanmasının Geri Bırakılması](http://i.hizliresim.com/gVPj0Z.jpg "Hükmün Açıklanmasının Geri Bırakılması")
+
+
 ![İftira Suçu](http://i.hizliresim.com/NgDR1Y.jpg "İftira Suçu")
 ![İftira Suçu Cezası](http://i.hizliresim.com/YW67bA.jpg "İftira Suçu Cezası")
 ![İftira Suçu](http://i.hizliresim.com/NgD0vN.jpg "İftira Suçu")
