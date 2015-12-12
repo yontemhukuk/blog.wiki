@@ -1,4 +1,8 @@
 
+
+
+![Zimmet Suçu](http://i.hizliresim.com/JkGqlo.jpg "Zimmet Suçu")
+
 ![Hükmün Açıklanmasının Geri Bırakılması](http://i.hizliresim.com/gVPj0Z.jpg "Hükmün Açıklanmasının Geri Bırakılması")
 
 
