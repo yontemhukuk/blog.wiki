@@ -1,5 +1,5 @@
 
-
+![Zimmet Suçu Nedir](http://i.hizliresim.com/r8D60m.jpg "Zimmet Suçu Nedir")
 ![Zimmet Suçu](http://i.hizliresim.com/lrD3ZX.jpg "Zimmet Suçu")
 ![Zimmet Suçu](http://i.hizliresim.com/JkGqlo.jpg "Zimmet Suçu")
 
