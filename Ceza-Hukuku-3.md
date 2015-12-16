@@ -1,3 +1,5 @@
+![Denetimli Serbestlik](http://i.hizliresim.com/6qzkmk.jpg "Denetimli Serbestlik")
+
 
 ![Zimmet Suçu Nedir](http://i.hizliresim.com/r8D60m.jpg "Zimmet Suçu Nedir")
 ![Zimmet Suçu](http://i.hizliresim.com/lrD3ZX.jpg "Zimmet Suçu")
