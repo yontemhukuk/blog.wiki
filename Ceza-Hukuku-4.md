@@ -1,7 +1,7 @@
 
-
-
-
+![Eşya Müsaderesi](http://i.hizliresim.com/Gok1ZZ.jpg "Eşya Müsaderesi")
+![Kazanç Müsaderesi](http://i.hizliresim.com/VvLyBZ.jpg "Kazanç Müsaderesi")
+![Para Müsaderesi](http://i.hizliresim.com/0mk2pZ.jpg "Para Müsaderesi")
 ![Müsadere Nedir](http://i.hizliresim.com/0mk2z8.jpg "Müsadere Nedir")
 
 ![Doktor Hatası Taksirle Ölüme Neden Olma](http://i.hizliresim.com/m1lvn2.jpg "Doktor Hatası Taksirle Ölüme Neden Olma")
