@@ -1,4 +1,4 @@
-![Tekerrür Nedir](http://i.hizliresim.com/A57yj7.jpg "Tekerrür Nedir")
+![Suçta Tekerrür](http://i.hizliresim.com/7MgyzW.jpg "Suçta Tekerrür")
 ![Tekerrür ve Mükerrirlere Özgü İnfaz Rejimi](http://i.hizliresim.com/65Py0W.jpg "Tekerrür ve Mükerrirlere Özgü İnfaz Rejimi")
 ![Tekerrür Nedir](http://i.hizliresim.com/A57yj7.jpg "Tekerrür Nedir")
 
