@@ -1,5 +1,5 @@
-
-
+![Tekerrür Nedir](http://i.hizliresim.com/A57yj7.jpg "Tekerrür Nedir")
+![Tekerrür ve Mükerrirlere Özgü İnfaz Rejimi](http://i.hizliresim.com/65Py0W.jpg "Tekerrür ve Mükerrirlere Özgü İnfaz Rejimi")
 ![Tekerrür Nedir](http://i.hizliresim.com/A57yj7.jpg "Tekerrür Nedir")
 
 ![Eşya Müsaderesi](http://i.hizliresim.com/Gok1ZZ.jpg "Eşya Müsaderesi")
