@@ -1,3 +1,6 @@
+![Kasten Adam Öldürmeye Teşebbüs Suçu](http://i.hizliresim.com/1MEqAb.jpg "Kasten Adam Öldürmeye Teşebbüs Suçu")
+![Kasten Adam Yaralama Suçu](http://i.hizliresim.com/nLlZZg.jpg "Kasten Adam Yaralama Suçu")
+
 ![Suçta Tekerrür](http://i.hizliresim.com/7MgyzW.jpg "Suçta Tekerrür")
 ![Tekerrür ve Mükerrirlere Özgü İnfaz Rejimi](http://i.hizliresim.com/65Py0W.jpg "Tekerrür ve Mükerrirlere Özgü İnfaz Rejimi")
 ![Tekerrür Nedir](http://i.hizliresim.com/A57yj7.jpg "Tekerrür Nedir")
