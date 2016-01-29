@@ -1,4 +1,4 @@
-![Özel Hayatın Gizliliğini İhlal Suçu Yargıtay Kararları](http://i.hizliresim.com/28ljBE.png"Özel Hayatın Gizliliğini İhlal Suçu Yargıtay Kararları")
+![Özel Hayatın Gizliliğini İhlal Suçu Yargıtay Kararları](http://i.hizliresim.com/28ljBE.png "Özel Hayatın Gizliliğini İhlal Suçu Yargıtay Kararları")
 
 
 ![Kasten Adam Öldürmeye Teşebbüs Suçu](http://i.hizliresim.com/1MEqAb.jpg "Kasten Adam Öldürmeye Teşebbüs Suçu")
