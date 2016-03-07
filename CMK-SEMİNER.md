@@ -1,0 +1,1 @@
+![Derhal Beraat Kararı](http://i.hizliresim.com/OAA3E3.jpg "Derhal Beraat Kararı") 
