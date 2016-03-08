@@ -1,5 +1,5 @@
 
-![Silahla Kasten Adam Öldürme Suçu](http://i.hizliresim.com/7ggynW.jpg "Silahla Kasten Adam Öldürme Suçu")
+![Silahla Kasten Adam Öldürme Suçu](http://i.hizliresim.com/pzzGp0.jpg "Silahla Kasten Adam Öldürme Suçu")
 ![Kasten Adam Öldürmenin Cezası](http://i.hizliresim.com/7ggynW.jpg "Kasten Adam Öldürmenin Cezası")
 ![Kasten Adam Öldürme Suçu](http://i.hizliresim.com/ljjbXb.jpg "Kasten Adam Öldürme Suçu")
 
