@@ -1,4 +1,4 @@
-
+![Şantaj Suçunun Cezası](http://i.hizliresim.com/E88kNz.jpg "Şantaj Suçunun Cezası")
 ![Şantaj Suçu Nedir](http://i.hizliresim.com/j33mqr.jpg "Şantaj Suçu Nedir")
 
 ![Silahla Kasten Adam Öldürme Suçu](http://i.hizliresim.com/pzzGp0.jpg "Silahla Kasten Adam Öldürme Suçu")
