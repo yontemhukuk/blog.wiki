@@ -1,1 +1,1 @@
-![Yargıtay Temyiz İncelemesi](http://www.kamudan.com/images/userfiles/1445335178993.jpg "Yargıtay Temyiz İncelemesi")
+![Yargıtay Temyiz İncelemesi](http://i.hizliresim.com/j3nOAn.jpg "Yargıtay Temyiz İncelemesi")
