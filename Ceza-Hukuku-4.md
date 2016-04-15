@@ -1,3 +1,9 @@
+
+![Kişiyi Hürriyetinden Yoksun Bırakma Suçu Cezası](http://i.hizliresim.com/4rAON4.jpg "Kişiyi Hürriyetinden Yoksun Bırakma Suçu")
+
+![Kişiyi Hürriyetinden Yoksun Kılma Suçu Cezası](http://i.hizliresim.com/4rAOvQ.jpg "Kişiyi Hürriyetinden Yoksun Kılma Suçu")
+
+
 ![Şantaj Suçunun Cezası](http://i.hizliresim.com/E88kNz.jpg "Şantaj Suçunun Cezası")
 ![Şantaj Suçu Nedir](http://i.hizliresim.com/j33mqr.jpg "Şantaj Suçu Nedir")
 
